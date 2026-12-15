@@ -11,3 +11,5 @@ Clone and install locally (ie with `pip install .`) and see `examples/huggingfac
 Future work:
 - Produce a JAX version of this
 - Produce a demo showing how you can finetune minGPT models for dependency free RLHF.
+
+Development planning: the long-term plan lives in [docs/GOAL_PLAN.md](docs/GOAL_PLAN.md), the current milestones in [docs/MILESTONES.md](docs/MILESTONES.md), and the next action in [docs/GOAL.md](docs/GOAL.md).
