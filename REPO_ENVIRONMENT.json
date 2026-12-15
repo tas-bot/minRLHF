@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "languages": [
+    {
+      "name": "python",
+      "package_manager": "pip",
+      "markers": [
+        "setup.py",
+        "requirements.txt"
+      ]
+    }
+  ],
+  "generated": {
+    "by": "repository-standard-rollout/v1",
+    "at": "2026-12-15",
+    "evidence": [
+      "setup.py",
+      "requirements.txt"
+    ]
+  },
+  "toolchain": {
+    "mise": false
+  }
+}
